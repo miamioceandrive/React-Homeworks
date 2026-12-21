@@ -1,0 +1,17 @@
+.language-switcher {
+  padding: 12px 24px;
+  font-size: 16px;
+  color: #3b1a5a;
+  background-color: #c98bf0;
+  border: 2px solid #5a2ee0;
+  border-radius: 20px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.language-switcher:hover {
+  color: #ffffff;
+  background-color: #9b4fd6;
+}
