@@ -1,0 +1,13 @@
+.item {
+  padding: 12px 14px;
+  color: #2d3142;
+  border-bottom: 1px solid #e2e6ee;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item:hover {
+  background-color: #f6f7fb;
+}

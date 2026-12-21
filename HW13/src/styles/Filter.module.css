@@ -1,0 +1,14 @@
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  color: #2d3142;
+  background-color: #eef1f6;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #0a7cff;
+}
