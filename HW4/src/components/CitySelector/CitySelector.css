@@ -1,0 +1,26 @@
+.city-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.city-selector__label {
+  font-weight: 600;
+  color: #2d3142;
+}
+
+.city-selector__select {
+  padding: 10px 14px;
+  font-size: 16px;
+  color: #2d3142;
+  background-color: #eef1f6;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+}
+
+.city-selector__select:focus {
+  border-color: #f4a261;
+}
