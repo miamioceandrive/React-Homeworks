@@ -1,0 +1,22 @@
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 64px;
+  color: #2d3142;
+}
+
+.text {
+  margin: 0;
+  font-size: 18px;
+  color: #4f5d75;
+}
+
+.link {
+  color: #0a7cff;
+}
