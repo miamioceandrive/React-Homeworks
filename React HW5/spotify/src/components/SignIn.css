@@ -1,0 +1,70 @@
+.sign-in {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.sign-in__label {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.sign-in__providers {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+  padding: 26px 40px;
+  border: 2px solid var(--green);
+  border-radius: 64px;
+}
+
+.sign-in__button {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+  background: var(--green);
+  color: var(--dark);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.sign-in__button svg {
+  width: 50px;
+  height: 50px;
+}
+
+.sign-in__button:hover,
+.sign-in__button:focus-visible {
+  background: var(--blue);
+  transform: translateY(-10px);
+  box-shadow: 0 14px 24px rgba(24, 119, 242, 0.35);
+  outline: none;
+}
+
+.sign-in__button:active {
+  transform: translateY(-6px);
+}
+
+@media (max-width: 480px) {
+  .sign-in__providers {
+    gap: 10px;
+    padding: 18px 24px;
+  }
+
+  .sign-in__button {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+  }
+
+  .sign-in__button svg {
+    width: 38px;
+    height: 38px;
+  }
+}
